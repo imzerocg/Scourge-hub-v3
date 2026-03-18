@@ -6,6 +6,9 @@
 
 Copyright (c) 2026 Scourge (imzerocg). All Rights Reserved.
 
+THIS SCRIPT IS NOT BEEN OBFUSCATED FOR BECOUSE TO HELP NEWBIES LEARN FROM IT BUT ANY REPRODUCTION IS NOT ALLOWED 
+
+
 This script and all associated code, systems, and assets are the intellectual
 property of the original developer ("Scourge"). Unauthorized use, reproduction,
 modification, distribution, or resale of this script, in whole or in part, is
